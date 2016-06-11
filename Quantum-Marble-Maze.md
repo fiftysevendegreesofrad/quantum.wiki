@@ -1,5 +1,9 @@
 This is the wiki for Quantum Marble Maze, which can currently be played (if you don't mind running Java in Firefox on Windows) at http://tropic.org.uk/~crispin/quantum/
 
+As you may guess from its appearance here, QMM is now open source.  
+
+I apologise in advance for the patches where the code is kludgy.  Any questions on what's going on, please feel free to ask.  Any general tips on writing better code, I'm receptive - as sole developer at work I haven't had a code review ever!  (Though I wouldn't bother commenting on obvious refactors of certain classes - I know some could use one - but the project isn't going to stay in Java anyway.  It was thrown together quickly and I took the approach of only refactoring when I needed to add functionality or debug).  
+
 # Where to take it next?
 
 The consensus overwhelmingly seems to be that it should be rewritten in Javascript for better usability.  This is probably a good first step.
