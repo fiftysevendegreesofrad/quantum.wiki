@@ -1,18 +1,5 @@
 This is the wiki for Quantum Marble Maze, which can currently be played (if you don't mind running Java in Firefox on Windows) at http://tropic.org.uk/~crispin/quantum/
 
-# License
-
-Due to popular request I’m open sourcing this project as of now.  So please do run off and do what you will with it!
-The code is released under GNU General Public License v3, with an extra term added:
-
-> Derivative works must display the following list of credits at an appropriate point during the running of the executable.  In version 1 this happens on the game menu and game end screen but any reasonable variation is fine.  Other contributors are invited to add themselves to this list (both in-game and in this license) as appropriate.
-
-> “Original concept & development: Crispin Cooper”
-
-The level designs, graphics, music and embedded sounds are released under CC Attribution-NonCommercial-ShareAlike 4.0 Intl.
-
-Note that levels with the NASA backdrop must also comply with CC Attribution as they currently do, and the Exo-Bold font is covered by the SIL Open Font License v1.10.
-
 # Where to take it next?
 
 The consensus overwhelmingly seems to be that it should be rewritten in Javascript for better usability.  This is probably a good first step.
@@ -54,3 +41,16 @@ For gameplay purposes it would be possible to simulate multiple particles with O
 2.	How about a counter which counts down, and when it reaches zero, a new particle is created with wavefunction determined by the wavefunction of the first particle.  The two wavefunctions are entangled, but continue to evolve independently after the instant of interaction. Possibilities could be kept to a minimum by having only two possibilities for the 2nd particle depending on whether the first was in zone A or B.  Thus there are only four wavefunctions to simulate: two particles times two states.  To visualise I would suggest assigning a different colour to each entangled state, and within that state, having the two particles be the same colour.  The user can probably distinguish between them on the screen as they’ll be in different places, for a while at least. 
 
 3.	If you really get multiple order-of-magnitude speedups it might *just* be possible to simulate two continuously interacting entangled particles on a very small level.  To visualise I’d still recommend one colour per state, but with some sort of hill climbing simplification algorithm to only display the n most likely sufficiently different states.
+
+# License
+
+Due to popular request I’m open sourcing this project as of now.  So please do run off and do what you will with it!
+The code is released under GNU General Public License v3, with an extra term added:
+
+> Derivative works must display the following list of credits at an appropriate point during the running of the executable.  In version 1 this happens on the game menu and game end screen but any reasonable variation is fine.  Other contributors are invited to add themselves to this list (both in-game and in this license) as appropriate.
+
+> “Original concept & development: Crispin Cooper”
+
+The level designs, graphics, music and embedded sounds are released under CC Attribution-NonCommercial-ShareAlike 4.0 Intl.
+
+Note that levels with the NASA backdrop must also comply with CC Attribution as they currently do, and the Exo-Bold font is covered by the SIL Open Font License v1.10.
