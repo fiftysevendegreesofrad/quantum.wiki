@@ -1,16 +1,14 @@
-This is the wiki for Quantum Marble Maze, a game with quantum mechanical behaviour, which can currently be played (if you don't mind running Java in Firefox on Windows) at http://tropic.org.uk/~crispin/quantum/
+This is the wiki for Quantum Marble Maze, a game with quantum mechanical behaviour.  It's possibly the only game that lets you steer quantum wavefunctions around everyday objects in an attempt to develop your intuition for how quantum mechanics works.  It can currently be played (if you don't mind running Java in Firefox on Windows) at http://tropic.org.uk/~crispin/quantum/
 
 As you may guess from its appearance here, QMM is now open source.  
 
-I apologise in advance for the patches where the code is kludgy.  Any questions on what's going on, please feel free to ask.  Any general tips on writing better code, I'm receptive - as sole developer at work I haven't had a code review ever!  (Though I wouldn't bother commenting on obvious refactors of certain classes - I know some could use one - but the project isn't going to stay in Java anyway.  It was thrown together quickly and I took the approach of only refactoring when I needed to add functionality or debug).  
-
 If you want to drop me a line please do so at zcrispin0.quantum@tropic.org.uk
 
-Though we could do with a mailing list.
+As time goes on we'll probably want a mailing list.
 
 # Where to take it next?
 
-The consensus overwhelmingly seems to be that it should be rewritten in Javascript for better usability.  This is probably a good first step.
+The consensus overwhelmingly seems to be that it should be rewritten in Javascript for wider usability.  This is probably a good first step.
 
 It’s not really up to me what happens to it any more, though if you’re feeling charitable I would quite like to end up with a Javascript port of the original game before we all disappear down the garden of forking paths ;)  
 
